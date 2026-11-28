@@ -1,0 +1,508 @@
+
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff8fb;
+    color: #98566f;
+    overflow-x: hidden;
+}
+
+h1, h2 {
+    font-family: 'Dancing Script', cursive;
+    color: #ad416a;
+}
+
+button, a {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* =========================
+   DECORACIONES FLOTANTES
+========================= */
+
+#fondoRomantico {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.particula {
+    position: absolute;
+    bottom: -50px;
+    color: #e89bb8;
+    opacity: 0.65;
+    animation: flotar 8s linear forwards;
+    pointer-events: none;
+}
+
+@keyframes flotar {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   PORTADA
+========================= */
+
+.portada-concierto {
+    min-height: 100vh;
+    width: 100%;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #fffafd,
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #fbe6ef,
+            #f7c8da,
+            #f8d6e5
+        );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 40px 20px;
+
+    position: relative;
+    z-index: 1;
+}
+
+.portada-contenido {
+    width: 100%;
+    max-width: 1100px;
+}
+
+.subtitulo {
+    letter-spacing: 6px;
+    font-size: 14px;
+    margin-bottom: 30px;
+    color: #98566f;
+}
+
+.portada-concierto h1 {
+    font-size: clamp(70px, 11vw, 150px);
+    line-height: 1.05;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+
+.descripcion-portada {
+    font-size: 22px;
+    margin: 25px auto 65px;
+    max-width: 900px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   BOTÓN DE LA PORTADA
+========================= */
+
+.boton-recuerdo {
+    display: inline-block;
+
+    background: linear-gradient(
+        135deg,
+        #d7779d,
+        #eea5c0
+    );
+
+    color: white;
+
+    padding: 25px 50px;
+    border-radius: 60px;
+
+    font-size: 20px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    box-shadow: 0 10px 30px rgba(173, 65, 106, 0.15);
+
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s;
+
+    animation: latido 2s infinite;
+}
+
+.boton-recuerdo:hover {
+    transform: scale(1.06);
+
+    box-shadow: 0 12px 35px rgba(173, 65, 106, 0.25);
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.04);
+    }
+}
+
+
+/* =========================
+   FLECHA
+========================= */
+
+.flecha {
+    font-size: 35px;
+    margin-top: 35px;
+    animation: rebote 1.5s infinite;
+}
+
+@keyframes rebote {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+
+/* =========================
+   CONTENIDO
+========================= */
+
+#contenidoRecuerdo {
+    position: relative;
+    z-index: 1;
+    background: #fff8fb;
+    padding: 50px 20px;
+}
+
+
+/* =========================
+   MENSAJE
+========================= */
+
+.mensaje-recuerdo {
+    max-width: 850px;
+    margin: 0 auto 80px;
+    text-align: center;
+    padding: 50px 25px;
+}
+
+.etiqueta {
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 25px;
+    color: #c17993;
+}
+
+.mensaje-recuerdo h2 {
+    font-size: 65px;
+    margin-bottom: 30px;
+}
+
+.mensaje-recuerdo p:last-child {
+    font-size: 18px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+
+/* =========================
+   FOTOS
+========================= */
+
+.seccion-fotos {
+    max-width: 1200px;
+    margin: 0 auto 90px;
+    text-align: center;
+
+    /* Evita que el ancla quede pegada al borde */
+    scroll-margin-top: 30px;
+}
+
+.seccion-fotos h2 {
+    font-size: 55px;
+    margin-bottom: 45px;
+}
+
+.galeria-concierto {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    align-items: stretch;
+}
+
+.foto-concierto {
+    background: white;
+
+    padding: 20px 20px 25px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(120, 40, 70, 0.10);
+
+    transition: transform 0.3s;
+}
+
+.foto-concierto:hover {
+    transform: translateY(-8px);
+}
+
+.foto-concierto img {
+    display: block;
+    width: 100%;
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+}
+
+.foto-concierto p {
+    padding-top: 20px;
+    font-size: 17px;
+}
+
+
+/* =========================
+   VIDEOS
+========================= */
+
+.seccion-videos {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto 90px;
+
+    text-align: center;
+}
+
+.seccion-videos h2 {
+    font-size: 55px;
+    margin-bottom: 45px;
+}
+
+.videos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+
+    width: 100%;
+
+    align-items: stretch;
+}
+
+.video-card {
+    width: 100%;
+    min-width: 0;
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(120, 40, 70, 0.12);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.video-card video {
+    display: block;
+
+    width: 100%;
+    height: 380px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 18px;
+
+    background: #2b1722;
+}
+
+.video-card p {
+    padding-top: 20px;
+    font-size: 17px;
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.final-recuerdo {
+    text-align: center;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 60px 20px 100px;
+}
+
+.final-recuerdo h2 {
+    font-size: 65px;
+    margin-bottom: 25px;
+}
+
+.final-recuerdo p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 40px;
+}
+
+
+/* BOTÓN VOLVER AL INICIO */
+
+.boton-final {
+    display: inline-block;
+
+    background: linear-gradient(
+        135deg,
+        #d7779d,
+        #eea5c0
+    );
+
+    color: white;
+
+    padding: 20px 40px;
+
+    border-radius: 50px;
+
+    font-size: 18px;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s;
+
+    box-shadow: 0 8px 20px rgba(173, 65, 106, 0.15);
+}
+
+.boton-final:hover {
+    transform: scale(1.05);
+
+    box-shadow: 0 10px 25px rgba(173, 65, 106, 0.25);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .portada-concierto {
+        min-height: 100vh;
+        padding: 30px 15px;
+    }
+
+    .subtitulo {
+        letter-spacing: 3px;
+        font-size: 11px;
+    }
+
+    .portada-concierto h1 {
+        font-size: 75px;
+    }
+
+    .descripcion-portada {
+        font-size: 17px;
+        margin-bottom: 45px;
+    }
+
+    .boton-recuerdo {
+        padding: 20px 30px;
+        font-size: 16px;
+    }
+
+    #contenidoRecuerdo {
+        padding: 30px 15px;
+    }
+
+    .mensaje-recuerdo {
+        padding: 35px 10px;
+        margin-bottom: 45px;
+    }
+
+    .mensaje-recuerdo h2 {
+        font-size: 45px;
+    }
+
+    .mensaje-recuerdo p:last-child {
+        font-size: 16px;
+    }
+
+    .seccion-fotos h2,
+    .seccion-videos h2,
+    .final-recuerdo h2 {
+        font-size: 42px;
+    }
+
+    .galeria-concierto {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .foto-concierto img {
+        height: 320px;
+    }
+
+    .videos {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .video-card video {
+        height: 280px;
+    }
+
+    .final-recuerdo {
+        padding: 40px 10px 70px;
+    }
+
+    .final-recuerdo p {
+        font-size: 16px;
+    }
+
+    .boton-final {
+        padding: 18px 25px;
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nuestro primer concierto ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="concierto.css">
+</head>
+<body>
+
+    <!-- DECORACIONES -->
+    <div id="fondoRomantico"></div>
+
+
+    <!-- PORTADA -->
+    <section class="portada-concierto">
+
+        <div class="portada-contenido">
+
+            <p class="subtitulo">
+                UN RECUERDO QUE SIEMPRE LLEVARÉ CONMIGO
+            </p>
+
+            <h1>
+                Nuestro primer<br>concierto ♡
+            </h1>
+
+            <p class="descripcion-portada">
+                Algunas noches terminan... pero algunos recuerdos
+                se quedan para siempre.
+            </p>
+
+            <!-- BOTÓN QUE REDIRIGE A LAS FOTOS -->
+            <a href="#seccion-fotos" class="boton-recuerdo">
+                Revive ese día conmigo ♡
+            </a>
+
+            <div class="flecha">
+                ↓
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTENIDO -->
+    <main id="contenidoRecuerdo">
+
+        <!-- FOTOS -->
+        <section class="seccion-fotos" id="seccion-fotos">
+
+            <h2>
+                Algunas fotos de aquella noche ♡
+            </h2>
+
+            <div class="galeria-concierto">
+
+                <div class="foto-concierto">
+
+                    <img src="../img/concierto1.jpeg"
+                         alt="Nuestro recuerdo en el concierto">
+
+                    <p>
+                        Un momento que quiero guardar ♡
+                    </p>
+
+                </div>
+
+                <div class="foto-concierto">
+
+                    <img src="../img/concierto2.jpeg"
+                         alt="Otra fotografía de nuestro concierto">
+
+                    <p>
+                        Contigo todo es más bonito ♡
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIDEOS -->
+        <section class="seccion-videos">
+
+            <h2>
+                Y otros que simplemente quiero guardar.
+            </h2>
+
+            <div class="videos">
+
+                <div class="video-card">
+
+                    <video controls playsinline preload="metadata">
+                        <source src="../videos/concierto1.mp4" type="video/mp4">
+                        Tu navegador no soporta video.
+                    </video>
+
+                    <p>
+                        Una noche que recordar ♡
+                    </p>
+
+                </div>
+
+
+                <div class="video-card">
+
+                    <video controls playsinline preload="metadata">
+                        <source src="../videos/concierto2.mp4" type="video/mp4">
+                        Tu navegador no soporta video.
+                    </video>
+
+                    <p>
+                        Y quiero volver a vivirla contigo ♡
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL -->
+        <section class="final-recuerdo">
+
+            <h2>
+                Ojalá tengamos muchas noches más ♡
+            </h2>
+
+            <p>
+                Mi amor owooooo ojala te guste este detalle para conservar el recuerdo de nuestro primer conciertom para siempre.
+                No importa cuántos años pasen, siempre recordaré esa noche como una de las más especiales de mi vida.
+                Te amo con todo mi corazon mi amor, ayer te veia saltar, cantar y ser tan feliz que no sabes lo feliz que me sentia de verte asi, y de poder compartir ese momento contigo.
+                Y si algún día olvidamos cómo se sintió aquella noche,
+                siempre podremos regresar aquí y recordarla.
+            </p>
+
+            <a href="../index.html" class="boton-final">
+                Volver a nuestra historia ♡
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- MÚSICA -->
+    <audio id="musicaConcierto" loop>
+        <source src="../audio/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="concierto.js"></script>
+
+</body>
+</html>
